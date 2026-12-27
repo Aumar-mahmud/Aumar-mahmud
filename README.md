@@ -8,11 +8,17 @@
 
 </div>
 
-I am a **Management Information Systems graduate** focused on **logistics data, process automation, and practical software solutions**.
+## Founder & Builder @ Neophron
 
-My background combines practical inventory-management experience with hands-on work in **Python, SQL, ETL, APIs, cloud fundamentals, and operational reporting**.
+I’m Aumar, a Management Information Systems graduate with hands-on experience in inventory management. **Neophron** is the name I use for two software products I’m building independently.
 
-I build tools that turn messy operational data and repetitive manual work into **cleaner, more reliable workflows**.
+### Neophron Logistik
+
+I’m building on [LogiClean](https://github.com/Aumar-mahmud/logiclean) to help logistics teams spot late shipments and trace problems back to the original records. A key question I’m working on is whether a shipment actually arrived late or someone entered the wrong date.
+
+### Neophron Drive
+
+I’m building a tool that transfers files from a download link directly to Google Drive. The server streams the file in chunks so you can skip downloading it to your device and uploading it again.
 
 ---
 
@@ -22,7 +28,7 @@ I build tools that turn messy operational data and repetitive manual work into *
 Python · SQL · Pandas · Excel · Power BI · ETL · Data Cleaning · Data Validation
 
 **Logistics & Operations**  
-Inventory Management · Supply Chain Data · Warehouse Processes · WMS/ERP Data Preparation
+Inventory Management · Supply Chain Data · Warehouse Processes · WMS/ERP Data Preparation · SAP MM fundamentals
 
 **Backend**  
 FastAPI · REST APIs · PostgreSQL · SQLAlchemy · Pydantic · JSON
@@ -32,7 +38,7 @@ AWS · EC2 · Linux · Nginx · Git · GitHub
 
 ---
 
-## Featured Project
+## Inside LogiClean
 
 <table>
 <tr>
@@ -69,11 +75,10 @@ A Python-based project for cleaning, validating, standardizing, and reporting on
 
 ---
 
-## Selected Projects
+## Other Projects
 
 | Project | Focus |
 |---|---|
-| [**LogiClean**](https://github.com/Aumar-mahmud/logiclean) | Logistics ETL, data cleaning, validation, inventory data |
 | [**Task Manager API**](https://github.com/Aumar-mahmud/task-manager-api) | FastAPI, PostgreSQL, SQLAlchemy, JWT, Pydantic |
 | [**AWS EC2 Website**](https://github.com/Aumar-mahmud/AWS-EC2-Website) | AWS EC2, Linux, SSH, security groups, Nginx |
 | [**Student Manager**](https://github.com/Aumar-mahmud/Student--Manager-) | Python, JSON persistence, modules, file handling |
